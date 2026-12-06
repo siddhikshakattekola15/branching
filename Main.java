@@ -10,6 +10,7 @@ public class Main{
         System.out.println("subtraction:"+(a-b));
         System.out.println("multiplication:"+(a*b));
         System.out.println("division:"+(a/b));
+        System.out.println("modulus:"+(a%b));
         sc.close();
     }
 }
