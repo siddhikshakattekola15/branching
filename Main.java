@@ -11,6 +11,14 @@ public class Main{
         System.out.println("multiplication:"+(a*b));
         System.out.println("division:"+(a/b));
         System.out.println("modulus:"+(a%b));
+        if(b!=0)
+        {
+            System.out.println("division:"+(a/b));
+            System.out.println("modulus:"+(a%b));
+        }
+        else{
+            System.out.println("error: division by zero is not allowed");
+        }
         sc.close();
     }
 }
